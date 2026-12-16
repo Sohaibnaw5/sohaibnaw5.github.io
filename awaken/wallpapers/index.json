@@ -1,23 +1,253 @@
 {
   "format": 1,
   "categories": [
-    {"id": "iconic", "label": "Iconic"},
-    {"id": "dark", "label": "Dark"},
-    {"id": "black_and_white", "label": "Black and white"},
-    {"id": "aesthetic", "label": "Aesthetic"}
+    {
+      "id": "iconic",
+      "label": "Iconic"
+    },
+    {
+      "id": "dark",
+      "label": "Dark"
+    },
+    {
+      "id": "black_and_white",
+      "label": "Black and white"
+    },
+    {
+      "id": "aesthetic",
+      "label": "Aesthetic"
+    }
   ],
   "items": [
-    {"id": "01_sea_chair", "title": "Chair in the sea", "category": "iconic", "image": "01_sea_chair.jpg", "thumb": "thumbs/01_sea_chair.webp"},
-    {"id": "65_hat_bow", "title": "Straw hat at the bow", "category": "iconic", "image": "65_hat_bow.jpg", "thumb": "thumbs/65_hat_bow.webp"},
-    {"id": "111_red_eclipse", "title": "Red eclipse", "category": "dark", "image": "111_red_eclipse.jpg", "thumb": "thumbs/111_red_eclipse.webp"},
-    {"id": "92_dark_black_cat", "title": "Black cat alley", "category": "dark", "image": "92_dark_black_cat.jpg", "thumb": "thumbs/92_dark_black_cat.webp"},
-    {"id": "22_bw_rooftop", "title": "Above the city", "category": "black_and_white", "image": "22_bw_rooftop.jpg", "thumb": "thumbs/22_bw_rooftop.webp"},
-    {"id": "116_bw_cat_grass", "title": "Cat in the tall grass", "category": "black_and_white", "image": "116_bw_cat_grass.jpg", "thumb": "thumbs/116_bw_cat_grass.webp"},
-    {"id": "128_ink_hilt", "title": "Hand on the hilt", "category": "black_and_white", "image": "128_ink_hilt.jpg", "thumb": "thumbs/128_ink_hilt.webp"},
-    {"id": "58_aes_pier", "title": "Pier at dusk", "category": "aesthetic", "image": "58_aes_pier.jpg", "thumb": "thumbs/58_aes_pier.webp"},
-    {"id": "59_aes_swing", "title": "Swing over the city", "category": "aesthetic", "image": "59_aes_swing.jpg", "thumb": "thumbs/59_aes_swing.webp"},
-    {"id": "126_open_sky", "title": "Open sky", "category": "aesthetic", "image": "126_open_sky.jpg", "thumb": "thumbs/126_open_sky.webp"},
-    {"id": "127_looking_up", "title": "Looking up", "category": "aesthetic", "image": "127_looking_up.jpg", "thumb": "thumbs/127_looking_up.webp"},
-    {"id": "129_frost", "title": "Frost", "category": "aesthetic", "image": "129_frost.jpg", "thumb": "thumbs/129_frost.webp"}
+    {
+      "id": "01_sea_chair",
+      "title": "Chair in the sea",
+      "category": "iconic",
+      "image": "01_sea_chair.jpg",
+      "thumb": "thumbs/01_sea_chair.webp"
+    },
+    {
+      "id": "65_hat_bow",
+      "title": "Straw hat at the bow",
+      "category": "iconic",
+      "image": "65_hat_bow.jpg",
+      "thumb": "thumbs/65_hat_bow.webp"
+    },
+    {
+      "id": "22_bw_rooftop",
+      "title": "Above the city",
+      "category": "black_and_white",
+      "image": "22_bw_rooftop.jpg",
+      "thumb": "thumbs/22_bw_rooftop.webp"
+    },
+    {
+      "id": "116_bw_cat_grass",
+      "title": "Cat in the tall grass",
+      "category": "black_and_white",
+      "image": "116_bw_cat_grass.jpg",
+      "thumb": "thumbs/116_bw_cat_grass.webp"
+    },
+    {
+      "id": "111_red_eclipse",
+      "title": "Red eclipse",
+      "category": "dark",
+      "image": "111_red_eclipse.jpg",
+      "thumb": "thumbs/111_red_eclipse.webp"
+    },
+    {
+      "id": "92_dark_black_cat",
+      "title": "Black cat alley",
+      "category": "dark",
+      "image": "92_dark_black_cat.jpg",
+      "thumb": "thumbs/92_dark_black_cat.webp"
+    },
+    {
+      "id": "58_aes_pier",
+      "title": "Pier at dusk",
+      "category": "aesthetic",
+      "image": "58_aes_pier.jpg",
+      "thumb": "thumbs/58_aes_pier.webp"
+    },
+    {
+      "id": "59_aes_swing",
+      "title": "Swing over the city",
+      "category": "aesthetic",
+      "image": "59_aes_swing.jpg",
+      "thumb": "thumbs/59_aes_swing.webp"
+    },
+    {
+      "id": "126_open_sky",
+      "title": "Under the open sky",
+      "category": "aesthetic",
+      "image": "126_open_sky.jpg",
+      "thumb": "thumbs/126_open_sky.webp"
+    },
+    {
+      "id": "127_looking_up",
+      "title": "Looking up",
+      "category": "aesthetic",
+      "image": "127_looking_up.jpg",
+      "thumb": "thumbs/127_looking_up.webp"
+    },
+    {
+      "id": "128_ink_hilt",
+      "title": "Hand on the hilt",
+      "category": "black_and_white",
+      "image": "128_ink_hilt.jpg",
+      "thumb": "thumbs/128_ink_hilt.webp"
+    },
+    {
+      "id": "129_frost",
+      "title": "Frost",
+      "category": "aesthetic",
+      "image": "129_frost.jpg",
+      "thumb": "thumbs/129_frost.webp"
+    },
+    {
+      "id": "130_golden_aura",
+      "title": "Golden aura",
+      "category": "iconic",
+      "image": "130_golden_aura.jpg",
+      "thumb": "thumbs/130_golden_aura.webp",
+      "pack": "https://aurafx-gallery.pages.dev/packs/130_golden_aura-1.zip",
+      "still": "https://aurafx-gallery.pages.dev/stills/130_golden_aura-1.webp",
+      "loop": "https://aurafx-gallery.pages.dev/loops/130_golden_aura-1.mp4",
+      "sha256": "2126794ebc1fe0f24aa4679861212eb9c43376031b674809a0c1b889f9865086",
+      "uses": [
+        "blink",
+        "hairwind",
+        "saiyan",
+        "stars",
+        "lightning",
+        "rollingmist",
+        "embers",
+        "mangapanels"
+      ],
+      "free": true
+    },
+    {
+      "id": "131_iron_mask",
+      "title": "Iron mask",
+      "category": "dark",
+      "image": "131_iron_mask.jpg",
+      "thumb": "thumbs/131_iron_mask.webp",
+      "pack": "https://aurafx-gallery.pages.dev/packs/131_iron_mask-1.zip",
+      "still": "https://aurafx-gallery.pages.dev/stills/131_iron_mask-1.webp",
+      "loop": "https://aurafx-gallery.pages.dev/loops/131_iron_mask-1.mp4",
+      "sha256": "405b7ef73edb739a76a2dd4480b69119d3bf2176577378c27fdf912ddbc84fe5",
+      "uses": [
+        "blink",
+        "glowingeyes",
+        "darklightning",
+        "embers",
+        "eyecontact"
+      ],
+      "free": false
+    },
+    {
+      "id": "132_ego",
+      "title": "Ego",
+      "category": "iconic",
+      "image": "132_ego.jpg",
+      "thumb": "thumbs/132_ego.webp",
+      "pack": "https://aurafx-gallery.pages.dev/packs/132_ego-1.zip",
+      "still": "https://aurafx-gallery.pages.dev/stills/132_ego-1.webp",
+      "loop": "https://aurafx-gallery.pages.dev/loops/132_ego-1.mp4",
+      "sha256": "f97a80fc24b510854fff4d2a520b9d1e7d759d630252b2e79107e825be42b185",
+      "uses": [
+        "blink",
+        "glowingeyes",
+        "saiyan",
+        "lightning",
+        "hairwind",
+        "rain",
+        "snow",
+        "thunderstrike"
+      ],
+      "free": false
+    },
+    {
+      "id": "133_blue_eyes",
+      "title": "Blue eyes",
+      "category": "dark",
+      "image": "133_blue_eyes.jpg",
+      "thumb": "thumbs/133_blue_eyes.webp",
+      "pack": "https://aurafx-gallery.pages.dev/packs/133_blue_eyes-1.zip",
+      "still": "https://aurafx-gallery.pages.dev/stills/133_blue_eyes-1.webp",
+      "loop": "https://aurafx-gallery.pages.dev/loops/133_blue_eyes-1.mp4",
+      "sha256": "7b1ac0242b99b7300743525e49c30f666be69da5ed99b516ec3c0f16d8b67999",
+      "uses": [
+        "glowingeyes",
+        "darklightning",
+        "blink",
+        "butterflies",
+        "eyecontact"
+      ],
+      "free": false
+    },
+    {
+      "id": "134_night_hood",
+      "title": "Night hood",
+      "category": "iconic",
+      "image": "134_night_hood.jpg",
+      "thumb": "thumbs/134_night_hood.webp",
+      "pack": "https://aurafx-gallery.pages.dev/packs/134_night_hood-2.zip",
+      "still": "https://aurafx-gallery.pages.dev/stills/134_night_hood-2.webp",
+      "loop": "https://aurafx-gallery.pages.dev/loops/134_night_hood-2.mp4",
+      "sha256": "6fe7b81f7d9b9128781a4cd329129fe2b6240e24113c36c421baf043d3e57124",
+      "uses": [
+        "rollingmist",
+        "thunderstorm",
+        "rain",
+        "blink",
+        "dangersense",
+        "glitch",
+        "glowingeyes",
+        "darklightning",
+        "shatteredglass"
+      ],
+      "free": false
+    },
+    {
+      "id": "135_blindfold",
+      "title": "Blindfold",
+      "category": "dark",
+      "image": "135_blindfold.jpg",
+      "thumb": "thumbs/135_blindfold.webp",
+      "pack": "https://aurafx-gallery.pages.dev/packs/135_blindfold-1.zip",
+      "still": "https://aurafx-gallery.pages.dev/stills/135_blindfold-1.webp",
+      "loop": "https://aurafx-gallery.pages.dev/loops/135_blindfold-1.mp4",
+      "sha256": "72fbc5972128fdb6127aaf31d0427891bbc8e069d37b96121e927e0776a93272",
+      "uses": [
+        "hairwind",
+        "blink",
+        "glowingeyes",
+        "glitch",
+        "rain",
+        "thunderstorm",
+        "eyecontact"
+      ],
+      "free": false
+    },
+    {
+      "id": "136_behind_the_mask",
+      "title": "Behind the mask",
+      "category": "dark",
+      "image": "136_behind_the_mask.jpg",
+      "thumb": "thumbs/136_behind_the_mask.webp",
+      "pack": "https://aurafx-gallery.pages.dev/packs/136_behind_the_mask-1.zip",
+      "still": "https://aurafx-gallery.pages.dev/stills/136_behind_the_mask-1.webp",
+      "loop": "https://aurafx-gallery.pages.dev/loops/136_behind_the_mask-1.mp4",
+      "sha256": "a2f6bcd893717733a4e2e3a1813b2a40ab2f91d5debc208959bf3f16828cb19a",
+      "uses": [
+        "blink",
+        "glowingeyes",
+        "butterflies",
+        "saiyan",
+        "glitch",
+        "shatteredglass"
+      ],
+      "free": false
+    }
   ]
 }

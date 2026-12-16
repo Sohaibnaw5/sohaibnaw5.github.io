@@ -55,12 +55,12 @@
 <body>
 <main>
   <h1>Aura FX — Privacy Policy</h1>
-  <p class="sub">Last updated 10 November 2026</p>
+  <p class="sub">Last updated 16 December 2026</p>
 
   <p>Aura FX (formerly Awaken) adds animated anime effects to a photo you already have and makes it a live wallpaper. This policy explains
      what the app does with your data. The short version: your photos never leave your
-     phone, and the only company Aura FX shares anything with is Google, for ads and for the
-     optional Premium purchase.</p>
+     phone, and the only company Aura FX shares anything with is Google, for ads, for the
+     optional Premium purchase, and for crash reports.</p>
 
   <h2>Your photos stay on your device</h2>
   <p>When you pick a photo, Aura FX reads it from your device's gallery and processes it
@@ -77,9 +77,16 @@
   <h2>Ready-made wallpapers</h2>
   <p>When you open the ready-made gallery, the app downloads the current list of Aura FX's own
      wallpapers, and small previews of any that are new, from our website (sohaibnaw5.github.io,
-     hosted by GitHub Pages). When you open one, it downloads that picture too. As with any web
-     request, GitHub's servers see your IP address; Aura FX sends nothing else, and the picture is
+     hosted by GitHub Pages). Finished wallpapers, and the short silent clips that show them moving,
+     come from our space on Cloudflare Pages (aurafx-gallery.pages.dev). When you open a wallpaper, it
+     is downloaded too. As with any web
+     request, GitHub's and Cloudflare's servers see your IP address; Aura FX sends nothing else, and the picture is
      then made into a wallpaper on your phone.</p>
+  <p>If "New wallpapers" notifications are on, the app also downloads that same list about once a
+     day in the background, and the previews of any new wallpapers, so it can tell you about them.
+     It compares the list with what it has already seen on your phone; nothing about you or your
+     phone is sent. Turn them off in Aura FX's Settings or in Android's notification settings, and
+     the app stops downloading it.</p>
 
   <h2>Searching Pinterest</h2>
   <p>If you search Pinterest from Aura FX, the app opens Pinterest's own app or your browser with
@@ -95,6 +102,8 @@
     <li>A count of how many wallpapers you have made, used only to decide when to show an ad.</li>
     <li>Which premium powers you have unlocked.</li>
     <li>Whether you have bought Premium, so that it keeps working without a connection.</li>
+    <li>For "New wallpapers" notifications: which ready-made wallpapers this phone has already
+        seen, which news it has already shown, and whether you want the notifications.</li>
   </ul>
   <p>All of this is local. None of it is sent anywhere.</p>
 
@@ -128,6 +137,20 @@
   <p>Once you own Premium, Aura FX shows no more ads, and from the next time it opens it no longer
      starts Google's ads SDK at all.</p>
 
+  <h2>Crash reports</h2>
+  <p>When Aura FX crashes or something in it goes wrong, it sends a crash report to Google's
+     Firebase Crashlytics, so the developer can find the fault and fix it. A report says what went
+     wrong and where in the app's code, with the phone's model, its Android version, how much
+     memory and storage it had free, the app's version, and a random ID for this installation of
+     the app, which is not linked to you or to your advertising ID. So that crashes can be counted
+     against how often the app is used, Crashlytics also notes each time the app starts, with that
+     same random ID and nothing else about what you do in it.</p>
+  <p>A crash report never contains your photos, your wallpapers, anything you typed, or your
+     location. Google keeps reports for 90 days and processes them under the
+     <a href="https://firebase.google.com/support/privacy">Firebase privacy terms</a>.</p>
+  <p>You can turn crash reports off at any time in <em>Settings → Send crash reports</em>; that
+     stops both the reports and those notes.</p>
+
   <h2>Your consent choices</h2>
   <p>If you are in the European Economic Area, the United Kingdom, Switzerland, or a US state
      with a privacy law that applies, Aura FX asks for your choices about personalised ads the
@@ -138,10 +161,11 @@
   <h2>What Aura FX does not do</h2>
   <ul>
     <li>No account, sign-in, name, email address or phone number is ever requested.</li>
-    <li>No analytics or usage tracking of any kind.</li>
+    <li>No analytics or usage tracking. The only things sent about how the app runs are crash
+        reports and the note that the app started, described above, and you can turn them off.</li>
     <li>No location data is collected.</li>
     <li>No contacts, messages, calendar or microphone access.</li>
-    <li>Nothing is sold or shared with any third party other than Google, for ads and purchases. A Pinterest search only opens Pinterest, at your request.</li>
+    <li>Nothing is sold or shared with any third party other than Google, for ads, purchases and crash reports. A Pinterest search only opens Pinterest, at your request.</li>
   </ul>
 
   <h2>Permissions</h2>
@@ -150,7 +174,11 @@
         image using Android's own photo picker, which hands the app that single picture and nothing
         else. The app cannot see any other photo on your device.</li>
     <li><strong>Internet and network state</strong> — used to load ads, to download the depth
-        model the first time you need it, and to download the ready-made wallpapers.</li>
+        model the first time you need it, to download the ready-made wallpapers, and to check
+        once a day for new ones.</li>
+    <li><strong>Notifications</strong> — used only to tell you when new wallpapers arrive in the
+        gallery, or for a short note about Aura FX, at most once a day. Android 13 and later ask
+        you first; you can turn them off in Aura FX's Settings or Android's.</li>
     <li><strong>Advertising ID</strong> — used by Google AdMob to serve ads, as described above.</li>
     <li><strong>Google Play billing</strong> — lets Google Play sell you Premium and tell the app
         that you own it.</li>
