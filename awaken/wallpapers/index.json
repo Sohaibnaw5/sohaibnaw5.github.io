@@ -105,141 +105,131 @@
       "thumb": "thumbs/129_frost.webp"
     },
     {
-      "id": "137_crimson_grin",
-      "title": "Crimson grin",
-      "category": "dark",
-      "image": "137_crimson_grin.jpg",
-      "thumb": "thumbs/137_crimson_grin.webp",
-      "pack": "https://aurafx-gallery.pages.dev/packs/137_crimson_grin-1.zip",
-      "still": "https://aurafx-gallery.pages.dev/stills/137_crimson_grin-1.webp",
-      "loop": "https://aurafx-gallery.pages.dev/loops/137_crimson_grin-1.mp4",
-      "sha256": "d59fb0ee562b94c35123394691fe1b2f6206558a2e6f7d5cac86b9c06e9227bd",
+      "id": "144_under_the_brim",
+      "title": "Under the brim",
+      "category": "iconic",
+      "image": "144_under_the_brim.jpg",
+      "thumb": "thumbs/144_under_the_brim.webp",
+      "pack": "https://aurafx-gallery.pages.dev/packs/144_under_the_brim-1.zip",
+      "still": "https://aurafx-gallery.pages.dev/stills/144_under_the_brim-1.webp",
+      "loop": "https://aurafx-gallery.pages.dev/loops/144_under_the_brim-1.mp4",
+      "sha256": "668fde799e9a65bf1bce7d1112311f7b1bafe07f56b6275449ed50182c817629",
       "uses": [
+        "rain",
+        "hairwind",
+        "darklightning",
+        "embers",
+        "inkbrush"
+      ],
+      "free": false
+    },
+    {
+      "id": "145_city_dive",
+      "title": "City dive",
+      "category": "iconic",
+      "image": "145_city_dive.jpg",
+      "thumb": "thumbs/145_city_dive.webp",
+      "pack": "https://aurafx-gallery.pages.dev/packs/145_city_dive-1.zip",
+      "still": "https://aurafx-gallery.pages.dev/stills/145_city_dive-1.webp",
+      "loop": "https://aurafx-gallery.pages.dev/loops/145_city_dive-1.mp4",
+      "sha256": "223a3e8393dd9d0d98c98ae2980ffc67c585c8f070a3cc660aa382c56d96601b",
+      "uses": [
+        "rain",
         "blink",
         "glowingeyes",
-        "darklightning",
-        "stars",
-        "rollingmist",
         "eyecontact"
       ],
       "free": false
     },
     {
-      "id": "138_blue_glare",
-      "title": "Blue glare",
+      "id": "146_violet_aura",
+      "title": "Violet aura",
       "category": "iconic",
-      "image": "138_blue_glare.jpg",
-      "thumb": "thumbs/138_blue_glare.webp",
-      "pack": "https://aurafx-gallery.pages.dev/packs/138_blue_glare-1.zip",
-      "still": "https://aurafx-gallery.pages.dev/stills/138_blue_glare-1.webp",
-      "loop": "https://aurafx-gallery.pages.dev/loops/138_blue_glare-1.mp4",
-      "sha256": "6ab7a6239b77b2a700a3bccbea7cfd214c8ab70eafea397653c43036a266beb5",
+      "image": "146_violet_aura.jpg",
+      "thumb": "thumbs/146_violet_aura.webp",
+      "pack": "https://aurafx-gallery.pages.dev/packs/146_violet_aura-1.zip",
+      "still": "https://aurafx-gallery.pages.dev/stills/146_violet_aura-1.webp",
+      "loop": "https://aurafx-gallery.pages.dev/loops/146_violet_aura-1.mp4",
+      "sha256": "96c3571b238a0c4020edc7cbb850c38ab9bb82f42e15661cd017669c2fb64a18",
       "uses": [
-        "hairwind",
-        "blink",
-        "glowingeyes",
         "saiyan",
+        "embers",
+        "hairwind",
+        "katanacuts"
+      ],
+      "free": true
+    },
+    {
+      "id": "147_red_storm",
+      "title": "Red storm",
+      "category": "dark",
+      "image": "147_red_storm.jpg",
+      "thumb": "thumbs/147_red_storm.webp",
+      "pack": "https://aurafx-gallery.pages.dev/packs/147_red_storm-1.zip",
+      "still": "https://aurafx-gallery.pages.dev/stills/147_red_storm-1.webp",
+      "loop": "https://aurafx-gallery.pages.dev/loops/147_red_storm-1.mp4",
+      "sha256": "5b40dacbf91126adcd419b8974df27a0263d0ae7ffd0350ca52c972883f731da",
+      "uses": [
+        "rain",
+        "thunderstorm",
+        "glitch",
+        "thunderstrike"
+      ],
+      "free": false
+    },
+    {
+      "id": "148_face_to_the_rain",
+      "title": "Face to the rain",
+      "category": "black_and_white",
+      "image": "148_face_to_the_rain.jpg",
+      "thumb": "thumbs/148_face_to_the_rain.webp",
+      "pack": "https://aurafx-gallery.pages.dev/packs/148_face_to_the_rain-1.zip",
+      "still": "https://aurafx-gallery.pages.dev/stills/148_face_to_the_rain-1.webp",
+      "loop": "https://aurafx-gallery.pages.dev/loops/148_face_to_the_rain-1.mp4",
+      "sha256": "b7c7eb9f8cf6fee8254e65bffec10c7ea1dae1766c5f5482ed0e324a6d7d2cd0",
+      "uses": [
+        "rain",
+        "thunderstorm",
+        "hairwind",
         "mangapanels"
       ],
       "free": false
     },
     {
-      "id": "139_rain_field",
-      "title": "Rain on the field",
+      "id": "149_snow_and_shadow",
+      "title": "Snow and shadow",
       "category": "black_and_white",
-      "image": "139_rain_field.jpg",
-      "thumb": "thumbs/139_rain_field.webp",
-      "pack": "https://aurafx-gallery.pages.dev/packs/139_rain_field-1.zip",
-      "still": "https://aurafx-gallery.pages.dev/stills/139_rain_field-1.webp",
-      "loop": "https://aurafx-gallery.pages.dev/loops/139_rain_field-1.mp4",
-      "sha256": "7911c8d54dc92815b638b635edc576fe2209a9876899e11776efcda757ce9481",
+      "image": "149_snow_and_shadow.jpg",
+      "thumb": "thumbs/149_snow_and_shadow.webp",
+      "pack": "https://aurafx-gallery.pages.dev/packs/149_snow_and_shadow-1.zip",
+      "still": "https://aurafx-gallery.pages.dev/stills/149_snow_and_shadow-1.webp",
+      "loop": "https://aurafx-gallery.pages.dev/loops/149_snow_and_shadow-1.mp4",
+      "sha256": "effcf3995308acc216f62c2be56b4bd50885ba77d01845eb24b56f5035a2bcec",
       "uses": [
-        "rain",
-        "thunderstorm",
-        "blink",
-        "glowingeyes",
-        "hairwind",
-        "glitch",
-        "eyecontact"
-      ],
-      "free": false
-    },
-    {
-      "id": "140_glitch_eye",
-      "title": "Glitched eye",
-      "category": "black_and_white",
-      "image": "140_glitch_eye.jpg",
-      "thumb": "thumbs/140_glitch_eye.webp",
-      "pack": "https://aurafx-gallery.pages.dev/packs/140_glitch_eye-1.zip",
-      "still": "https://aurafx-gallery.pages.dev/stills/140_glitch_eye-1.webp",
-      "loop": "https://aurafx-gallery.pages.dev/loops/140_glitch_eye-1.mp4",
-      "sha256": "4283a12ac8fed128863c0a201fa1da10788c039364aaee3c097a175a5155bd2b",
-      "uses": [
-        "crimsoneyes",
-        "hairwind",
-        "saiyan",
-        "glitch",
-        "eyecontact"
-      ],
-      "free": false
-    },
-    {
-      "id": "141_into_the_red",
-      "title": "Into the red",
-      "category": "dark",
-      "image": "141_into_the_red.jpg",
-      "thumb": "thumbs/141_into_the_red.webp",
-      "pack": "https://aurafx-gallery.pages.dev/packs/141_into_the_red-1.zip",
-      "still": "https://aurafx-gallery.pages.dev/stills/141_into_the_red-1.webp",
-      "loop": "https://aurafx-gallery.pages.dev/loops/141_into_the_red-1.mp4",
-      "sha256": "7830f8f5460e1308eae7be79a38fde349024b276a4466c02780f1958c57cbb6e",
-      "uses": [
-        "thunderstorm",
-        "crows",
-        "rain",
-        "glitch",
-        "thunderstrike"
-      ],
-      "free": false
-    },
-    {
-      "id": "142_wave_in_the_rain",
-      "title": "Wave in the rain",
-      "category": "aesthetic",
-      "image": "142_wave_in_the_rain.jpg",
-      "thumb": "thumbs/142_wave_in_the_rain.webp",
-      "pack": "https://aurafx-gallery.pages.dev/packs/142_wave_in_the_rain-1.zip",
-      "still": "https://aurafx-gallery.pages.dev/stills/142_wave_in_the_rain-1.webp",
-      "loop": "https://aurafx-gallery.pages.dev/loops/142_wave_in_the_rain-1.mp4",
-      "sha256": "e1dcbbe8ce8f3dc3569a5ee8ba0e1e38b8d099950757e5638e7367d5ec2e66b9",
-      "uses": [
-        "blink",
-        "glowingeyes",
-        "rain",
-        "glitch",
-        "fireflies",
-        "shatteredglass"
-      ],
-      "free": false
-    },
-    {
-      "id": "143_storm_eyes",
-      "title": "Storm eyes",
-      "category": "iconic",
-      "image": "143_storm_eyes.jpg",
-      "thumb": "thumbs/143_storm_eyes.webp",
-      "pack": "https://aurafx-gallery.pages.dev/packs/143_storm_eyes-1.zip",
-      "still": "https://aurafx-gallery.pages.dev/stills/143_storm_eyes-1.webp",
-      "loop": "https://aurafx-gallery.pages.dev/loops/143_storm_eyes-1.mp4",
-      "sha256": "6be1cf757d874eea0eb99348a08d5352c8d2d5f00d3ccd596c728dd8b1c15891",
-      "uses": [
-        "glowingeyes",
-        "blink",
-        "darklightning",
         "snow",
-        "thunderstrike"
+        "rollingmist",
+        "saiyan",
+        "awakening"
       ],
-      "free": true
+      "free": false
+    },
+    {
+      "id": "150_red_scarf",
+      "title": "Red scarf",
+      "category": "aesthetic",
+      "image": "150_red_scarf.jpg",
+      "thumb": "thumbs/150_red_scarf.webp",
+      "pack": "https://aurafx-gallery.pages.dev/packs/150_red_scarf-1.zip",
+      "still": "https://aurafx-gallery.pages.dev/stills/150_red_scarf-1.webp",
+      "loop": "https://aurafx-gallery.pages.dev/loops/150_red_scarf-1.mp4",
+      "sha256": "9d85b169428c559d7a1b713dcc574f9b4d622dabb3948810daf17161470d5eab",
+      "uses": [
+        "sakura",
+        "glowingeyes",
+        "blink",
+        "sparklewand"
+      ],
+      "free": false
     }
   ]
 }
